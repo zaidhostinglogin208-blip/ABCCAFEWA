@@ -4,6 +4,8 @@
 
 :root {
   --paper: #f6edd8;
+  --font-serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 /* Natural paper: layered fibre noise built from tiny gradients + an SVG grain. */
