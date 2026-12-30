@@ -130,7 +130,7 @@ export default function Experience({ menu }: { menu: MenuData }) {
             </button>
           </div>
           {mode === "book" && (
-            <nav aria-label="Menu categories" className="thin-scroll flex flex-1 items-center gap-1.5 overflow-x-auto whitespace-nowrap py-0.5">
+            <nav aria-label="Menu categories" className="flex flex-1 items-center gap-1.5 overflow-x-auto whitespace-nowrap py-0.5 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               {menu.categories.map((c) => {
                 const active = currentCategory?.id === c.id;
                 return (
