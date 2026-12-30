@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "mitti-ke-rang-mein-tandoori",
+      "title": "MITTI KE RANG MEIN TANDOORI",
+      "blurb": "From the clay oven, with fire and patience.",
+      "items": [
+        { "id": "rahat-cafe-spl-mutton-kabab", "name": "Rahat Café Spl. Mutton Kabab", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-honey-lemon-kabab", "name": "Chicken Honey Lemon Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "slice-kobab", "name": "Slice Kobab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "malai-kabab", "name": "Malai Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "logis-af-tandoori", "name": "Logis A/F Tandoori", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-tandoori-full", "name": "Chicken Tandoori (Full)", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-tandoori-half", "name": "Chicken Tandoori (Half)", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-tangri-kobab", "name": "Chicken Tangri Kobab", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "reshmi-kabab", "name": "Reshmi Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "tikka-kabab", "name": "Tikka Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "haryali-kabab", "name": "Haryali Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "whole-chicken-tandoori", "name": "Whole Chicken Tandoori", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "boti-kabab", "name": "Boti Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "afgani-chicken-tandoori", "name": "Afgani Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "fish-tikka", "name": "Fish Tikka", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "badshi-kabab", "name": "Badshi Kabab", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "cheese-chilli", "name": "Cheese Chilli", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-chatpata-tandoori", "name": "Chicken Chatpata", "pieces": "10 pcs", "price": null, "image": "", "status": "available", "visible": true }
+      ]
+    },
+    {
+      "id": "tandoor-ka-tohfa-naan-roti",
+      "title": "TANDOOR KA TOHFA — NAAN / ROTI",
+      "blurb": "Baked fresh in the tandoor, one by one.",
+      "items": [
+        { "id": "plain-nan", "name": "Plain Nan", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "butter-nan", "name": "Butter Nan", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "plain-roti", "name": "Plain Roti", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "butter-roti", "name": "Butter Roti", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "masala-kulcha", "name": "Masala Kulcha", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "baby-nan", "name": "Baby Nan", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "kesar-baby-nan", "name": "Kesar Baby Nan", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "garlic-nan", "name": "Garlic Nan", "pieces": "", "price": null, "image": "", "status": "available", "visible": true }
+      ]
+    },
+    {
+      "id": "khazana-chicken-gravy",
+      "title": "KHAZANA CHICKEN GRAVY",
+      "blurb": "Slow gravies, kept warm and close at hand.",
+      "items": [
+        { "id": "chicken-kadai-full", "name": "Chicken Kadai (Full)", "pieces": "12 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-kadai-half", "name": "Chicken Kadai (Half)", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-tawa-masala", "name": "Chicken Tawa Masala", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-kashmiri", "name": "Chicken Kashmiri", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-handi", "name": "Chicken Handi", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-bharta", "name": "Chicken Bharta", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-masala-gravy", "name": "Chicken Masala", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-do-piyaza", "name": "Chicken Do Piyaza", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "labab-da-chicken", "name": "Labab Da Chicken", "pieces": "8 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-amritsari", "name": "Chicken Amritsari", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "murgh-makhani", "name": "Murgh Makhani", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "afgani-chicken-gravy", "name": "Afgani Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-tikka-butter-masala", "name": "Chicken Tikka Butter Masala", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-reshmi-butter-masala", "name": "Chicken Reshmi Butter Masala", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-butter-masala", "name": "Chicken Butter Masala", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-chatpata-gravy", "name": "Chicken Chatpata", "pieces": "10 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-curry", "name": "Chicken Curry", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-kassa", "name": "Chicken Kassa", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-kolkapuri", "name": "Chicken Kolkapuri", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "sunrise-chicken", "name": "Sunrise Chicken", "pieces": "12 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "hyderabadi-chicken", "name": "Hyderabadi Chicken", "pieces": "6 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-ra-ra-masala", "name": "Chicken Ra Ra Masala", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-kulcha", "name": "Chicken Kulcha", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "nilam-bari-chicken", "name": "Nilam Bari Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "maxcico-chicken", "name": "Maxcico Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "nawabi-chicken", "name": "Nawabi Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "rukshana-chicken", "name": "Rukshana Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "jugal-bandi-chicken", "name": "Jugal Bandi Chicken", "pieces": "8 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chilli-chicken-master", "name": "Chilli Chicken Master", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-punjabi", "name": "Chicken Punjabi", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "lahori-chicken", "name": "Lahori Chicken", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-kasturi", "name": "Chicken Kasturi", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "chicken-patiala", "name": "Chicken Patiala", "pieces": "", "price": null, "image": "", "status": "available", "visible": true }
+      ]
+    },
+    {
+      "id": "khazana-mutton-gravy",
+      "title": "KHAZANA MUTTON GRAVY",
+      "blurb": "Deep, slow-cooked gravies from the handi.",
+      "items": [
+        { "id": "mutton-do-piyaza", "name": "Mutton Do Piyaza", "pieces": "3 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-kulcha", "name": "Mutton Kulcha", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-masala", "name": "Mutton Masala", "pieces": "3 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-curry", "name": "Mutton Curry", "pieces": "3 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-rara-masala", "name": "Mutton Rara Masala", "pieces": "", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-rogan-juice", "name": "Mutton Rogan Juice", "pieces": "3 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-shahi-korma", "name": "Mutton Shahi Korma", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true },
+        { "id": "mutton-rara-gost", "name": "Mutton Rara Gost", "pieces": "4 pcs", "price": null, "image": "", "status": "available", "visible": true }
+      ]
+    }
+  ]
+}
