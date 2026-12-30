@@ -117,7 +117,7 @@ export default function Experience({ menu }: { menu: MenuData }) {
   return (
     <div>
       {/* mode toggle + category nav */}
-      <div className="sticky top-16 z-30 border-b border-line/70 bg-cream/90 backdrop-blur">
+      <div className="sticky top-0 z-30 border-b border-line/70 bg-cream/90 backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-2.5">
           <div className="flex overflow-hidden rounded-full border border-line bg-paper shadow-sm" role="group" aria-label="Menu view">
             <button type="button" onClick={() => setMode("book")} aria-pressed={mode === "book"}

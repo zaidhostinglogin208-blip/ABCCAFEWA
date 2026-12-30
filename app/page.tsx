@@ -14,7 +14,7 @@ export default function HomePage() {
   return (
     <div className="min-h-dvh bg-cream">
       {/* quiet header */}
-      <header className="fixed inset-x-0 top-0 z-40 border-b border-line/60 bg-cream/90 backdrop-blur">
+      <header className="absolute inset-x-0 top-0 z-40 border-b border-line/60 bg-cream/90 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
           <Link href="/" className="flex items-center gap-2.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60 rounded-md">
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-terra text-cream">
@@ -74,7 +74,7 @@ export default function HomePage() {
         </section>
 
         {/* the book */}
-        <section id="book" className="scroll-mt-16">
+        <section id="book" className="scroll-mt-12">
           <Experience menu={menu} />
         </section>
 
