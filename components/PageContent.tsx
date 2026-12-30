@@ -46,14 +46,14 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
         <div className="absolute inset-4 rounded-[8px] border border-cream/15" aria-hidden />
         <div className="relative flex h-full flex-col items-center justify-center px-10 text-center">
           <ArchMotif className="mb-5 h-28 w-24 text-cream/80" />
-          <p className="text-[11px] font-semibold uppercase tracking-[0.35em] text-cream/70">From the mitti oven</p>
+          <p className="text-[12px] font-semibold text-cream/70">From the mitti oven</p>
           <h2 className="mt-3 font-serif text-5xl font-semibold leading-none tracking-tight">Rahat Café</h2>
           <div className="mt-5"><Ornament tone="cream" /></div>
           <p className="mt-5 font-serif text-xl italic text-cream/90">Menu Book</p>
           <p className="mt-2 max-w-[240px] text-[12px] leading-relaxed text-cream/65">
             Tandoori · Naan / Roti · Handi gravies — cooked slow, served warm.
           </p>
-          <p className="absolute bottom-8 text-[10px] uppercase tracking-[0.3em] text-cream/50">Scroll to open</p>
+          <p className="absolute bottom-8 text-[11px] font-medium text-cream/50">Scroll to open</p>
         </div>
       </div>
     );
@@ -75,14 +75,14 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
       <div className={`paper-tex relative h-full w-full overflow-hidden ${outerRadius} text-coffee`}>
         <div className={`absolute inset-y-0 ${side === "right" ? "left-0" : "right-0"} w-12 ${spineShade} from-coffee/10 to-transparent`} aria-hidden />
         <div className="relative flex h-full flex-col px-10 py-12">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-clay">Namaste</p>
-          <h3 className="mt-3 font-serif text-[34px] font-semibold leading-tight">Welcome to<br />Rahat Café</h3>
+          <p className="text-[11px] font-semibold text-clay">Namaste</p>
+          <h3 className="mt-2 font-serif text-[32px] font-semibold leading-tight">Welcome to<br />Rahat Café</h3>
           <div className="mt-4"><Ornament /></div>
-          <p className="mt-5 text-[13.5px] leading-relaxed text-bark">
+          <p className="mt-4 text-[14px] leading-relaxed text-bark">
             This book holds our tandoor and handi — kababs from the clay oven,
             breads baked one by one, and gravies kept warm in the khazana.
           </p>
-          <p className="mt-4 text-[13.5px] leading-relaxed text-bark">
+          <p className="mt-4 text-[14px] leading-relaxed text-bark">
             Turn each page slowly. Where a dish shows its pieces, that is how
             it comes to your table. If a price is not printed, please ask our
             team — it will be confirmed before you order.
@@ -102,8 +102,8 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
       <div className={`paper-tex relative h-full w-full overflow-hidden ${outerRadius} text-coffee`}>
         <div className={`absolute inset-y-0 ${side === "right" ? "left-0" : "right-0"} w-12 ${spineShade} from-coffee/10 to-transparent`} aria-hidden />
         <div className="relative flex h-full flex-col px-10 py-12">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.3em] text-clay">Contents</p>
-          <h3 className="mt-3 font-serif text-[30px] font-semibold leading-tight">In this book</h3>
+          <p className="text-[11px] font-semibold text-clay">Contents</p>
+          <h3 className="mt-2 font-serif text-[32px] font-semibold leading-tight">In this book</h3>
           <div className="mt-4"><Ornament /></div>
           <nav className="mt-7 space-y-4" aria-label="Menu contents">
             {page.categories.map((c, i) => (
@@ -113,7 +113,7 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
                 onClick={() => onGoCategory?.(c.id)}
                 className="group flex w-full items-baseline gap-2 text-left"
               >
-                <span className="font-serif text-[13px] italic text-clay">{String(i + 1).padStart(2, "0")}</span>
+                <span className="font-serif text-[13px] text-clay">{String(i + 1).padStart(2, "0")}</span>
                 <span className="font-serif text-[15px] font-medium leading-snug group-hover:text-terra group-hover:underline group-hover:decoration-clay/50 group-hover:underline-offset-4">
                   {c.title}
                 </span>
@@ -137,7 +137,7 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
         <div className={`absolute inset-y-0 ${side === "right" ? "left-0" : "right-0"} w-12 ${spineShade} from-coffee/10 to-transparent`} aria-hidden />
         <div className="relative flex h-full flex-col items-center justify-center px-10 text-center">
           <ArchMotif className="h-20 w-16 text-mitti/40" />
-          <h3 className="mt-6 font-serif text-[30px] font-semibold leading-tight">Shukriya</h3>
+          <h3 className="mt-6 font-serif text-[32px] font-semibold leading-tight">Shukriya</h3>
           <div className="mt-4"><Ornament /></div>
           <p className="mt-5 max-w-[280px] text-[13px] leading-relaxed text-bark">
             Thank you for reading our menu book. Please let our team know
@@ -158,11 +158,11 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
       <div className={`absolute inset-y-0 ${side === "right" ? "left-0" : "right-0"} w-12 ${spineShade} from-coffee/10 to-transparent`} aria-hidden />
       <div className="relative flex h-full flex-col px-9 py-9">
         <div className="flex items-center justify-between gap-3">
-          <p className="text-[9.5px] font-bold uppercase tracking-[0.28em] text-clay">
+          <p className="text-[11px] font-semibold text-clay">
             {cat.title}
           </p>
           {page.part > 1 && (
-            <span className="rounded-full border border-line bg-cream/70 px-2 py-0.5 text-[9px] font-semibold uppercase tracking-widest text-mitti">
+            <span className="rounded-md border border-line bg-cream/70 px-2 py-0.5 text-[11px] font-medium text-mitti">
               Continued
             </span>
           )}
@@ -170,13 +170,13 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
 
         {page.isFirstOfCategory ? (
           <>
-            <h3 className="mt-3 font-serif text-[27px] font-semibold leading-[1.12] tracking-tight">{cat.title}</h3>
-            {cat.blurb && <p className="mt-2 font-serif text-[13px] italic leading-snug text-mitti">{cat.blurb}</p>}
+            <h3 className="mt-2 font-serif text-[28px] font-semibold leading-[1.12] tracking-tight">{cat.title}</h3>
+            {cat.blurb && <p className="mt-2 font-serif text-[14px] italic leading-snug text-mitti">{cat.blurb}</p>}
             <div className="mt-3.5"><Ornament /></div>
           </>
         ) : (
           <div className="mt-2.5 border-b border-line pb-2.5">
-            <p className="font-serif text-[13px] italic text-mitti">{cat.title} — continued</p>
+            <p className="font-serif text-[14px] italic text-mitti">{cat.title} — continued</p>
           </div>
         )}
 
@@ -189,7 +189,7 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
                 <button
                   type="button"
                   onClick={() => onItemClick?.(item, cat.title)}
-                  className="group flex w-full items-baseline gap-2 rounded-md px-1.5 py-[5px] text-left transition-colors hover:bg-parchment/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60"
+                  className="group flex w-full items-baseline gap-2 rounded-md px-2 py-1.5 text-left transition-colors hover:bg-parchment/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60"
                   aria-label={`${item.name}${item.pieces ? `, ${item.pieces}` : ""}${price ? `, ${price}` : ""}. View closer.`}
                 >
                   {item.image && (
@@ -197,20 +197,20 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
                     <img src={item.image} alt="" className="h-9 w-9 shrink-0 self-center rounded-md object-cover ring-1 ring-line" />
                   )}
                   <span className={`min-w-0 ${unavailable ? "opacity-45" : ""}`}>
-                    <span className="block truncate font-serif text-[15px] font-medium leading-snug text-coffee group-hover:text-terra">
+                    <span className="block truncate font-serif text-[16px] font-medium leading-snug text-coffee group-hover:text-terra">
                       {item.name}
                     </span>
                     {item.pieces && (
-                      <span className="mt-0.5 block text-[10px] font-semibold uppercase tracking-[0.14em] text-clay/90">
+                      <span className="mt-0.5 block text-[11px] font-semibold text-clay/90">
                         {item.pieces}
                       </span>
                     )}
                   </span>
                   <span className="mx-1 flex-1 self-center border-b border-dotted border-mitti/35" aria-hidden />
                   {unavailable ? (
-                    <span className="shrink-0 rounded-full bg-beige px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-bark">Unavailable</span>
+                    <span className="shrink-0 rounded-md bg-beige px-2 py-0.5 text-[11px] font-semibold text-bark">Unavailable</span>
                   ) : price ? (
-                    <span className="shrink-0 text-[14px] font-bold tabular text-coffee">{price}</span>
+                    <span className="shrink-0 text-[14px] font-semibold tabular text-coffee">{price}</span>
                   ) : null}
                 </button>
               </li>
@@ -218,7 +218,7 @@ export default function PageContent({ page, side, onItemClick, onGoCategory }: P
           })}
         </ul>
 
-        <p className="mt-2 text-[10.5px] italic text-muted">Tap any dish to view it closer.</p>
+        <p className="mt-2 text-[11px] text-muted">Tap any dish to view it closer</p>
         <PageFooter n={page.pageNumber} label={cat.title} side={side} />
       </div>
     </div>
@@ -229,7 +229,7 @@ function PageFooter({ n, label, side }: { n: number; label: string; side: "left"
   if (!n) return null;
   return (
     <div className={`pointer-events-none absolute bottom-4 ${side === "left" ? "left-9" : "right-9"} flex items-center gap-2 text-mitti/70`}>
-      <span className="text-[9px] font-semibold uppercase tracking-[0.22em]">{label}</span>
+      <span className="text-[11px] font-semibold">{label}</span>
       <span className="text-[11px] tabular">{n}</span>
     </div>
   );

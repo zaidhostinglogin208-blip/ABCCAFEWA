@@ -14,7 +14,7 @@ export default function MenuListView({
           <a
             key={c.id}
             href={`#list-${c.id}`}
-            className="rounded-full border border-line bg-paper px-3.5 py-1.5 text-[12px] font-semibold text-bark shadow-sm transition-colors hover:border-clay hover:text-terra focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60"
+            className="rounded-lg border border-line bg-paper px-3 py-1.5 text-[12px] font-semibold text-bark shadow-sm transition-colors hover:border-clay hover:text-terra focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60"
           >
             {c.title}
           </a>
@@ -24,9 +24,9 @@ export default function MenuListView({
       {menu.categories.map((cat) => (
         <section key={cat.id} id={`list-${cat.id}`} className="mb-12 scroll-mt-32">
           <div className="paper-tex rounded-2xl border border-line p-6 shadow-lift sm:p-8">
-            <p className="text-[10px] font-bold uppercase tracking-[0.28em] text-clay">Rahat Café</p>
-            <h3 className="mt-1.5 font-serif text-[26px] font-semibold leading-tight text-coffee">{cat.title}</h3>
-            {cat.blurb && <p className="mt-1 font-serif text-[13px] italic text-mitti">{cat.blurb}</p>}
+            <p className="text-[11px] font-semibold text-clay">Rahat Café</p>
+            <h3 className="mt-1 font-serif text-[28px] font-semibold leading-tight text-coffee">{cat.title}</h3>
+            {cat.blurb && <p className="mt-1 font-serif text-[14px] leading-snug text-mitti">{cat.blurb}</p>}
             <div className="mb-4 mt-4 h-px bg-line" />
             <ul className="divide-y divide-line/70">
               {cat.items.map((item) => {
@@ -47,14 +47,14 @@ export default function MenuListView({
                       <span className={unavailable ? "opacity-45" : ""}>
                         <span className="font-serif text-[16px] font-medium text-coffee group-hover:text-terra">{item.name}</span>
                         {item.pieces && (
-                          <span className="ml-2 text-[10px] font-semibold uppercase tracking-[0.14em] text-clay">{item.pieces}</span>
+                          <span className="ml-2 text-[11px] font-semibold text-clay">{item.pieces}</span>
                         )}
                       </span>
                       <span className="mx-1 flex-1 border-b border-dotted border-mitti/35" aria-hidden />
                       {unavailable ? (
-                        <span className="shrink-0 rounded-full bg-beige px-2 py-0.5 text-[9px] font-bold uppercase tracking-widest text-bark">Unavailable</span>
+                        <span className="shrink-0 rounded-md bg-beige px-2 py-0.5 text-[11px] font-semibold text-bark">Unavailable</span>
                       ) : price ? (
-                        <span className="shrink-0 text-[15px] font-bold tabular text-coffee">{price}</span>
+                        <span className="shrink-0 text-[16px] font-semibold tabular text-coffee">{price}</span>
                       ) : null}
                     </button>
                   </li>
@@ -64,7 +64,7 @@ export default function MenuListView({
           </div>
         </section>
       ))}
-      <p className="text-center font-serif text-sm italic text-muted">Shukriya — Rahat Café</p>
+      <p className="text-center font-serif text-[14px] text-muted">Shukriya — Rahat Café</p>
     </div>
   );
 }

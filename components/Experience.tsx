@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import { BookOpen, ChevronLeft, ChevronRight, ListOrdered, X } from "lucide-react";
+import { BookOpen, ChevronLeft, ChevronRight, Flame, ListOrdered, X } from "lucide-react";
 import type { MenuData, MenuItem } from "@/lib/menu";
 import { formatPrice } from "@/lib/menu";
 import { buildLeaves, buildPages, categoryAtLeaf } from "@/lib/paginate";
@@ -118,31 +118,31 @@ export default function Experience({ menu }: { menu: MenuData }) {
     <div>
       {/* mode toggle + category nav */}
       <div className="sticky top-0 z-30 border-b border-line/70 bg-cream/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-2 px-4 py-2.5">
-          <div className="flex overflow-hidden rounded-full border border-line bg-paper shadow-sm" role="group" aria-label="Menu view">
+        <div className="mx-auto flex max-w-6xl items-center gap-2 px-4 py-2">
+          <div className="flex shrink-0 gap-1 rounded-lg border border-line bg-paper p-1 shadow-sm" role="group" aria-label="Menu view">
             <button type="button" onClick={() => setMode("book")} aria-pressed={mode === "book"}
-              className={`flex items-center gap-1.5 px-3.5 py-1.5 text-[12px] font-bold transition-colors ${mode === "book" ? "bg-terra text-cream" : "text-bark hover:text-terra"}`}>
-              <BookOpen className="h-3.5 w-3.5" strokeWidth={2} /> Book
+              className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 text-[12px] font-semibold transition-colors ${mode === "book" ? "bg-terra text-cream" : "text-bark hover:text-terra"}`}>
+              <BookOpen className="h-4 w-4" strokeWidth={1.75} /> Book
             </button>
             <button type="button" onClick={() => setMode("list")} aria-pressed={mode === "list"}
-              className={`flex items-center gap-1.5 px-3.5 py-1.5 text-[12px] font-bold transition-colors ${mode === "list" ? "bg-terra text-cream" : "text-bark hover:text-terra"}`}>
-              <ListOrdered className="h-3.5 w-3.5" strokeWidth={2} /> List
+              className={`flex items-center gap-1.5 rounded-md px-3 py-1.5 text-[12px] font-semibold transition-colors ${mode === "list" ? "bg-terra text-cream" : "text-bark hover:text-terra"}`}>
+              <ListOrdered className="h-4 w-4" strokeWidth={1.75} /> List
             </button>
           </div>
           {mode === "book" && (
-            <nav aria-label="Menu categories" className="flex flex-wrap items-center gap-1.5">
+            <nav aria-label="Menu categories" className="thin-scroll flex flex-1 items-center gap-1.5 overflow-x-auto whitespace-nowrap py-0.5">
               {menu.categories.map((c) => {
                 const active = currentCategory?.id === c.id;
                 return (
                   <button key={c.id} type="button" onClick={() => goToCategory(c.id)} aria-current={active ? "true" : undefined}
-                    className={`rounded-full border px-3 py-1.5 text-[11.5px] font-bold tracking-wide transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60 ${active ? "border-clay bg-clay text-cream shadow-sm" : "border-line bg-paper text-bark hover:border-clay hover:text-terra"}`}>
+                    className={`shrink-0 rounded-lg border px-3 py-1.5 text-[12px] font-semibold transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-clay/60 ${active ? "border-clay bg-clay text-cream shadow-sm" : "border-line bg-paper text-bark hover:border-clay hover:text-terra"}`}>
                     {c.title}
                   </button>
                 );
               })}
             </nav>
           )}
-          <span className="ml-auto hidden text-[11px] font-medium text-muted md:block">
+          <span className="ml-auto hidden shrink-0 text-[12px] font-medium text-muted xl:block">
             {mode === "book" ? "Scroll to turn pages · Arrow keys work too" : "A calm list reading of the same book"}
           </span>
         </div>
@@ -161,11 +161,11 @@ export default function Experience({ menu }: { menu: MenuData }) {
               <div className="flex w-full max-w-[1180px] items-center justify-center gap-2 lg:justify-between">
                 {/* host — desktop standing figure */}
                 <div className="relative hidden w-[250px] shrink-0 lg:block" aria-live="polite">
-                  <div key={speech} className="fade-up absolute -top-2 left-0 right-2 z-10 rounded-2xl rounded-bl-sm border border-line bg-paper px-4 py-3 shadow-lift">
-                    <p className="text-[12.5px] leading-relaxed text-bark">{speech}</p>
+                  <div key={speech} className="absolute -top-2 left-0 right-2 z-10 rounded-2xl rounded-bl-sm border border-line bg-paper px-4 py-3 shadow-lift">
+                    <p className="text-[13px] leading-relaxed text-bark">{speech}</p>
                   </div>
                   <Host gesture={gesture} className="mx-auto mt-24 h-[430px] w-auto drop-shadow-[0_18px_22px_rgba(0,0,0,0.4)]" />
-                  <p className="mt-1 text-center text-[11px] font-semibold uppercase tracking-[0.25em] text-cream/60">Your host · Rahat Café</p>
+                  <p className="mt-1 text-center text-[12px] font-medium text-cream/60">Your host · Rahat Café</p>
                 </div>
 
                 {/* book stage */}
@@ -196,20 +196,20 @@ export default function Experience({ menu }: { menu: MenuData }) {
             {/* page controls */}
             <div className="relative z-20 flex items-center justify-center gap-3 pb-5 pt-1">
               <button type="button" onClick={() => scrollToProgress(Math.round(progress) - 1)} disabled={progress < 0.05}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/25 bg-coffee/60 text-cream transition-all hover:bg-terra disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream/70"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/25 bg-coffee/60 text-cream transition-colors hover:bg-terra disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream/70"
                 aria-label="Previous page">
                 <ChevronLeft className="h-5 w-5" />
               </button>
               <div className="flex items-center gap-1.5" aria-hidden>
                 {leaves.map((l) => (
-                  <span key={l.index} className={`h-1.5 rounded-full transition-all duration-300 ${Math.round(progress) === l.index || (l.index === 0 && progress < 1) ? "w-5 bg-cream" : "w-1.5 bg-cream/40"}`} />
+                  <span key={l.index} className={`h-1.5 w-1.5 rounded-full transition-[transform,background-color] duration-300 ${Math.round(progress) === l.index || (l.index === 0 && progress < 1) ? "scale-150 bg-cream" : "bg-cream/40"}`} />
                 ))}
               </div>
               <span className="min-w-[74px] text-center text-[11px] font-semibold tabular tracking-wide text-cream/70">
                 {progress < 0.15 ? "Closed book" : `${Math.min(leafCount, Math.floor(progress) + 1)} / ${leafCount} leaves`}
               </span>
               <button type="button" onClick={() => scrollToProgress(Math.round(progress) + 1)} disabled={progress > leafCount - 0.05}
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/25 bg-coffee/60 text-cream transition-all hover:bg-terra disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream/70"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-cream/25 bg-coffee/60 text-cream transition-colors hover:bg-terra disabled:opacity-35 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream/70"
                 aria-label="Next page">
                 <ChevronRight className="h-5 w-5" />
               </button>
@@ -226,11 +226,11 @@ export default function Experience({ menu }: { menu: MenuData }) {
               // eslint-disable-next-line @next/next/no-img-element
               <img src={zoomed.item.image} alt={zoomed.item.name} className="h-16 w-16 rounded-xl object-cover ring-1 ring-line" />
             ) : (
-              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-parchment font-serif text-xl text-clay ring-1 ring-line" aria-hidden>ॐ</div>
+              <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-parchment text-clay ring-1 ring-line" aria-hidden><Flame className="h-6 w-6" strokeWidth={1.5} /></div>
             )}
             <div className="min-w-0 flex-1">
-              <p className="text-[9.5px] font-bold uppercase tracking-[0.25em] text-clay">{zoomed.categoryTitle}</p>
-              <p className="truncate font-serif text-[18px] font-semibold text-coffee">{zoomed.item.name}</p>
+              <p className="text-[11px] font-semibold text-clay">{zoomed.categoryTitle}</p>
+              <p className="truncate font-serif text-[20px] font-semibold text-coffee">{zoomed.item.name}</p>
               <p className="text-[12px] text-muted">
                 {zoomed.item.pieces ? `${zoomed.item.pieces} · ` : ""}
                 {formatPrice(zoomed.item.price) ?? "Price confirmed at the counter"}
